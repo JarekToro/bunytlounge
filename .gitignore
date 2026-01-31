@@ -1,7 +1,19 @@
+# Python
 .venv/
 __pycache__
 .mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Build
 dist/
+
+# Node/Bun
+node_modules/
+
+# Auth state
 auth_state
+
+# Documentation
 docs/_build
 docs/generated

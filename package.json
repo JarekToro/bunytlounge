@@ -1,0 +1,41 @@
+{
+  "name": "bunytlounge",
+  "version": "3.2.0",
+  "description": "TypeScript/Bun wrapper for YouTube Lounge API",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bun build ./src/index.ts --outdir ./dist --target node",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "dev": "bun run --watch src/index.ts"
+  },
+  "keywords": [
+    "youtube",
+    "lounge",
+    "api",
+    "remote",
+    "control",
+    "tv"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ]
+}
